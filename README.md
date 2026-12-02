@@ -400,6 +400,7 @@ The platform covers key jurisdictions like Paraguay, Panama, Georgia, Prospera (
 | 87 | Mobimatter | eSIM marketplace offering prepaid data plans with minimal identity needs | [mobimatter.com](https://www.mobimatter.com) | 🆕 |
 | 88 | ⭐ Mullvad VPN | No-logs VPN accepting BTC, XMR, Lightning, and cash. No personal info required | [mullvad.net](https://mullvad.net) | 🆕 |
 | 89 | ⭐ Silent Link | Zero-KYC eSIM provider, pay via Bitcoin/Lightning, anonymous mobile data in 100+ countries | [silent.link](https://silent.link) | 🆕 |
+| 90 | Nymis | Crypto privacy scanner, wallet linkage detection, and cross-chain private swap aggregator | [nymis.io](https://nymis.io) | 🆕 |
 
 </details>
 
